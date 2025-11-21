@@ -1,0 +1,920 @@
+[
+    {
+      "id": "coin1",
+      "name": "Coin",
+      "coords": [240, 405],
+      "category": "Coins",
+      "description": "After beating all Isle 1 bosses, Chip will move revealing a coin."
+    },
+    {
+      "id": "coin2",
+      "name": "Coin",
+      "coords": [262.25, 718.25],
+      "category": "Coins",
+      "description": "Hidden behind the cabin."
+    },
+    {
+      "id": "coin3",
+      "name": "Coin",
+      "coords": [327, 524],
+      "category": "Coins",
+      "description": "Take the secret path that connects behind Wally Warbles and Grim Matchstick. Then come back here and speak with Ginger."
+    },
+    {
+      "id": "coin4",
+      "name": "Coin",
+      "coords": [340, 733.5],
+      "category": "Coins",
+      "description": "After parrying anywhere 4 times in a row without hitting the ground, speak to Buster."
+    },
+    {
+      "id": "coin5",
+      "name": "Coin",
+      "coords": [387.25, 990],
+      "category": "Coins",
+      "description": "Hidden behind the ticket booth."
+    },
+    {
+      "id": "coin6",
+      "name": "Coin",
+      "coords": [259, 91],
+      "category": "Coins",
+      "description": "At the end of the tutorial."
+    },
+    {
+      "id": "coin9",
+      "name": "3 Coins",
+      "coords": [234, 226],
+      "category": "Coins",
+      "description": "Speak with Mac."
+    },
+    {
+      "id": "coin14",
+      "name": "5 Coins",
+      "coords": [234.25, 268.25],
+      "category": "Coins",
+      "description": "Forest Follies Coins."
+    },
+    {
+      "id": "coin19",
+      "name": "5 Coins",
+      "coords": [255, 356.25],
+      "category": "Coins",
+      "description": "Treetop Trouble Coins."
+    },
+    {
+      "id": "coin24",
+      "name": "5 Coins",
+      "coords": [317, 506.5],
+      "category": "Coins",
+      "description": "Funfair Fever Coins."
+    },
+    {
+      "id": "coin29",
+      "name": "5 Coins",
+      "coords": [267, 691.5],
+      "category": "Coins",
+      "description": "Funhouse Frazzle Coins."
+    },
+    {
+      "id": "coin34",
+      "name": "5 Coins",
+      "coords": [281.5, 1118.75],
+      "category": "Coins",
+      "description": "Perilous Piers Coins."
+    },
+    {
+      "id": "coin39",
+      "name": "5 Coins",
+      "coords": [344.25, 835.25],
+      "category": "Coins",
+      "description": "Rugged Ridge Coins."
+    },
+    {
+      "id": "coin40",
+      "name": "Coin",
+      "coords": [601, 211],
+      "category": "Coins",
+      "description": "At the end of Recipe for Ms. Chalice."
+    },
+    {
+      "id": "coin41",
+      "name": "Coin",
+      "coords": [608, 1256],
+      "category": "Coins",
+      "description": "Hidden behind the wall."
+    },
+    {
+      "id": "coin44",
+      "name": "3 Coins",
+      "coords": [583.25, 252],
+      "category": "Coins",
+      "description": "Speak with Buckley."
+    },
+    {
+      "id": "coin46",
+      "name": "2 Coins",
+      "coords": [638, 15],
+      "category": "Coins",
+      "description": "Defeat The Pawns, then speak with the King."
+    },
+    {
+      "id": "coin48",
+      "name": "2 Coins",
+      "coords": [638, 25],
+      "category": "Coins",
+      "description": "Defeat The Knight, then speak with the King."
+    },
+    {
+      "id": "coin50",
+      "name": "2 Coins",
+      "coords": [638, 35],
+      "category": "Coins",
+      "description": "Defeat The Bishop, then speak with the King."
+    },
+    {
+      "id": "coin52",
+      "name": "2 Coins",
+      "coords": [638, 45],
+      "category": "Coins",
+      "description": "Defeat The Rook, then speak with the King."
+    },
+    {
+      "id": "coin55",
+      "name": "3 Coins",
+      "coords": [638, 55],
+      "category": "Coins",
+      "description": "Defeat The Queen, then speak with the King."
+    },
+    {
+      "id": "coin56",
+      "name": "Coin",
+      "coords": [616.25, 141.25],
+      "category": "Coins",
+      "description": "Take the secret path behind the Porkrind's Emporium."
+    },
+    {
+        "id": "boss1",
+        "name": "The Root Pack",
+        "coords": [183, 228.75],
+        "category": "Boss",
+        "description": "Inkwell Isle 1 Boss",
+        "icon": "root.png"
+    },
+    {
+        "id": "boss2",
+        "name": "Goopy Le Grande",
+        "coords": [260, 275],
+        "category": "Boss",
+        "description": "Inkwell Isle 1 Boss",
+        "icon": "goopy.png"
+    },
+    {
+        "id": "boss3",
+        "name": "Cagney Carnation",
+        "coords": [248, 449],
+        "category": "Boss",
+        "description": "Inkwell Isle 1 Boss",
+        "icon": "cagney.png"
+    },
+    {
+        "id": "boss4",
+        "name": "Hilda Berg",
+        "coords": [302.5, 405.5],
+        "category": "Boss",
+        "description": "Inkwell Isle 1 Boss",
+        "icon": "hilda.png"
+    },
+    {
+        "id": "boss5",
+        "name": "Ribby and Croaks",
+        "coords": [134.5, 267.5],
+        "category": "Boss",
+        "description": "Inkwell Isle 1 Boss",
+        "icon": "frogs.png"
+    },
+    {
+        "id": "boss6",
+        "name": "Beppi The Clown",
+        "coords": [214, 647.5],
+        "category": "Boss",
+        "description": "Inkwell Isle 2 Boss",
+        "icon": "beppi.png"
+    },
+    {
+        "id": "boss7",
+        "name": "Djimmi The Great",
+        "coords": [272, 576],
+        "category": "Boss",
+        "description": "Inkwell Isle 2 Boss",
+        "icon": "djimmi.png"
+    },
+    {
+        "id": "boss8",
+        "name": "Baroness Von Bon Bon",
+        "coords": [274, 498],
+        "category": "Boss",
+        "description": "Inkwell Isle 2 Boss",
+        "icon": "bonbon.png"
+    },
+    {
+        "id": "boss9",
+        "name": "Wally Warbles",
+        "coords": [368.75, 484],
+        "category": "Boss",
+        "description": "Inkwell Isle 2 Boss",
+        "icon": "wally.png"
+    },
+    {
+        "id": "boss10",
+        "name": "Grim Matchstick",
+        "coords": [364, 710],
+        "category": "Boss",
+        "description": "Inkwell Isle 2 Boss",
+        "icon": "grim.png"
+    },
+    {
+        "id": "boss11",
+        "name": "Rumor Honeybottoms",
+        "coords": [275.25, 843],
+        "category": "Boss",
+        "description": "Inkwell Isle 3 Boss",
+        "icon": "honey.png"
+    },
+    {
+        "id": "boss12",
+        "name": "Werner Werman",
+        "coords": [289, 928.25],
+        "category": "Boss",
+        "description": "Inkwell Isle 3 Boss",
+        "icon": "werner.png"
+    },
+    {
+        "id": "boss13",
+        "name": "Captain Brineybeard",
+        "coords": [206, 1098],
+        "category": "Boss",
+        "description": "Inkwell Isle 3 Boss",
+        "icon": "captain.png"
+    },
+    {
+        "id": "boss14",
+        "name": "Cala Maria",
+        "coords": [383.5, 1088],
+        "category": "Boss",
+        "description": "Inkwell Isle 3 Boss",
+        "icon": "cala.png"
+    },
+    {
+        "id": "boss15",
+        "name": "Dr. Kahl's Robot",
+        "coords": [422.75, 871.5],
+        "category": "Boss",
+        "description": "Inkwell Isle 3 Boss",
+        "icon": "kahl.png"
+    },
+    {
+        "id": "boss16",
+        "name": "Sally Stageplay",
+        "coords": [457.75, 988],
+        "category": "Boss",
+        "description": "Inkwell Isle 3 Boss",
+        "icon": "sally.png"
+    },
+    {
+        "id": "boss17",
+        "name": "Phantom Express",
+        "coords": [505.5, 1088.5],
+        "category": "Boss",
+        "description": "Inkwell Isle 3 Boss",
+        "icon": "phantom.png"
+    },
+    {
+        "id": "boss18",
+        "name": "King Dice",
+        "coords": [627, 1303],
+        "category": "Boss",
+        "description": "Inkwell Hell Boss",
+        "icon": "dice.png"
+    },
+    {
+        "id": "boss19",
+        "name": "The Devil",
+        "coords": [607, 1338],
+        "category": "Boss",
+        "description": "Inkwell Hell Boss",
+        "icon": "devil.png"
+    },
+    {
+        "id": "boss20",
+        "name": "Moonshine Mob",
+        "coords": [524.25, 181],
+        "category": "Boss",
+        "description": "Inkwell Isle 4 Boss",
+        "icon": "moonshine.png"
+    },
+    {
+        "id": "boss21",
+        "name": "Esther Winchester",
+        "coords": [470.5, 210],
+        "category": "Boss",
+        "description": "Inkwell Isle 4 Boss",
+        "icon": "esther.png"
+    },
+    {
+        "id": "boss22",
+        "name": "The Howling Aces",
+        "coords": [513.75, 359],
+        "category": "Boss",
+        "description": "Inkwell Isle 4 Boss",
+        "icon": "aces.png"
+    },
+    {
+        "id": "boss23",
+        "name": "Mortimer Freeze",
+        "coords": [592.25, 429],
+        "category": "Boss",
+        "description": "Inkwell Isle 4 Boss",
+        "icon": "mortimer.png"
+    },
+    {
+        "id": "boss24",
+        "name": "Glumstone The Giant",
+        "coords": [619.75, 343],
+        "category": "Boss",
+        "description": "Inkwell Isle 4 Boss",
+        "icon": "glumstone.png"
+    },
+    {
+        "id": "boss25",
+        "name": "Chef Saltbaker",
+        "coords": [602.75, 169],
+        "category": "Boss",
+        "description": "Inkwell Isle 4 Boss",
+        "icon": "saltbaker.png"
+    },
+    {
+        "id": "boss26",
+        "name": "Angel and Devil",
+        "coords": [545, 324],
+        "category": "Boss",
+        "description": "Inkwell Isle 4 Secret Boss",
+        "icon": "angel.png"
+    },
+    {
+        "id": "king1",
+        "name": "The Queen",
+        "coords": [621.25, 55],
+        "category": "King",
+        "description": "The King's Leap Boss",
+        "icon": "queen.png"
+    },
+    {
+        "id": "king2",
+        "name": "The Rook",
+        "coords": [621.25, 45],
+        "category": "King",
+        "description": "The King's Leap Boss",
+        "icon": "rook.png"
+    },
+    {
+        "id": "king3",
+        "name": "The Bishop",
+        "coords": [621.25, 35],
+        "category": "King",
+        "description": "The King's Leap Boss",
+        "icon": "bishop.png"
+    },
+    {
+        "id": "king4",
+        "name": "The Knight",
+        "coords": [621.25, 25],
+        "category": "King",
+        "description": "The King's Leap Boss",
+        "icon": "knight.png"
+    },
+    {
+        "id": "king5",
+        "name": "The Pawns",
+        "coords": [621.25, 15],
+        "category": "King",
+        "description": "The King's Leap Boss",
+        "icon": "pawns.png"
+    },
+    {
+        "id": "run1",
+        "name": "Forest Follies",
+        "coords": [234.25, 258.25],
+        "category": "RunGun",
+        "description": "Inkwell Isle 1 Run 'n Gun",
+        "icon": "forest.png"
+    },
+    {
+        "id": "run2",
+        "name": "Treetop Trouble",
+        "coords": [255, 346.25],
+        "category": "RunGun",
+        "description": "Inkwell Isle 1 Run 'n Gun",
+        "icon": "tree.png"
+    },
+    {
+        "id": "run3",
+        "name": "Funhouse Frazzle",
+        "coords": [267, 681.5],
+        "category": "RunGun",
+        "description": "Inkwell Isle 2 Run 'n Gun",
+        "icon": "frazzle.png"
+    },
+    {
+        "id": "run4",
+        "name": "Funfair Fever",
+        "coords": [317, 496.5],
+        "category": "RunGun",
+        "description": "Inkwell Isle 2 Run 'n Gun",
+        "icon": "funfair.png"
+    },
+    {
+        "id": "run5",
+        "name": "Perilous Piers",
+        "coords": [281.5, 1108.75],
+        "category": "RunGun",
+        "description": "Inkwell Isle 3 Run 'n Gun",
+        "icon": "piers.png"
+    },
+    {
+        "id": "run6",
+        "name": "Rugged Ridge",
+        "coords": [344.25, 845.25],
+        "category": "RunGun",
+        "description": "Inkwell Isle 3 Run 'n Gun",
+        "icon": "rugged.png"
+    },
+    {
+        "id": "boat1",
+        "name": "The Boatman",
+        "coords": [147.5, 405],
+        "category": "Travel",
+        "description": "Fast Travel Location"
+    },
+    {
+        "id": "boat2",
+        "name": "The Boatman",
+        "coords": [190, 760.25],
+        "category": "Travel",
+        "description": "Fast Travel Location"
+    },
+    {
+        "id": "boat3",
+        "name": "The Boatman",
+        "coords": [323.5, 1161.5],
+        "category": "Travel",
+        "description": "Fast Travel Location"
+    },
+    {
+        "id": "boat4",
+        "name": "The Boatman",
+        "coords": [512.25, 68.25],
+        "category": "Travel",
+        "description": "Fast Travel Location"
+    },
+    {
+        "id": "npc1",
+        "name": "Angel",
+        "coords": [145.75, 355],
+        "category": "NPC",
+        "description": "Inkwell Isle 1 NPC",
+        "icon": "fish.png"
+    },
+    {
+        "id": "npc2",
+        "name": "Buckley",
+        "coords": [583.25, 242],
+        "category": "NPC",
+        "description": "Inkwell Isle 4 NPC",
+        "icon": "buckley.png"
+    },
+    {
+        "id": "npc3",
+        "name": "Buster",
+        "coords": [340, 723.5],
+        "category": "NPC",
+        "description": "Inkwell Isle 2 NPC",
+        "icon": "buster.png"
+    },
+    {
+        "id": "npc4",
+        "name": "Canteen Hughes",
+        "coords": [309, 336],
+        "category": "NPC",
+        "description": "Inkwell Isle 1 NPC",
+        "icon": "canteen.png"
+    },
+    {
+        "id": "npc5",
+        "name": "Canteen Hughes",
+        "coords": [291.5, 532],
+        "category": "NPC",
+        "description": "Talk to Canteen to receive mini-bombs.",
+        "icon": "canteen.png"
+    },
+    {
+        "id": "npc6",
+        "name": "Chip",
+        "coords": [240, 395],
+        "category": "NPC",
+        "description": "Inkwell Isle 1 NPC",
+        "icon": "chip.png"
+    },
+    {
+        "id": "npc7",
+        "name": "Cora",
+        "coords": [220.25, 965],
+        "category": "NPC",
+        "description": "Inkwell Isle 3 NPC",
+        "icon": "cora.png"
+    },
+    {
+        "id": "npc8",
+        "name": "Elder Kettle",
+        "coords": [259, 101],
+        "category": "NPC",
+        "description": "Inkwell Isle 1 NPC",
+        "icon": "elder.png"
+    },
+    {
+        "id": "npc9",
+        "name": "Four Mel Arrangement",
+        "coords": [251.75, 611.5],
+        "category": "NPC",
+        "description": "Inkwell Isle 2 NPCs",
+        "icon": "mel.png"
+    },
+    {
+        "id": "npc10",
+        "name": "Ginger",
+        "coords": [327, 514],
+        "category": "NPC",
+        "description": "Inkwell Isle 2 NPC",
+        "icon": "ginger.png"
+    },
+    {
+        "id": "npc10",
+        "name": "Inspector Graves",
+        "coords": [548, 366],
+        "category": "NPC",
+        "description": "Inkwell Isle 4 NPC",
+        "icon": "graves.png"
+    },
+    {
+        "id": "npc11",
+        "name": "Senita",
+        "coords": [479, 266],
+        "category": "NPC",
+        "description": "Inkwell Isle 4 NPC",
+        "icon": "senita.png"
+    },
+    {
+        "id": "npc12",
+        "name": "Mac",
+        "coords": [234, 216],
+        "category": "NPC",
+        "description": "Inkwell Isle 1 NPC",
+        "icon": "mac.png"
+    },
+    {
+        "id": "npc13",
+        "name": "Quint",
+        "coords": [179.25, 286.75],
+        "category": "NPC",
+        "description": "Inkwell Isle 1 NPC",
+        "icon": "quint.png"
+    },
+    {
+        "id": "npc14",
+        "name": "Lumin, Digby, and Prynne",
+        "coords": [625.5, 287],
+        "category": "NPC",
+        "description": "Inkwell Isle 4 NPCs",
+        "icon": "ldp.png"
+    },
+    {
+        "id": "npc15",
+        "name": "Lucien",
+        "coords": [378.75, 623.5],
+        "category": "NPC",
+        "description": "Inkwell Isle 2 NPC",
+        "icon": "lucien.png"
+    },
+    {
+        "id": "npc16",
+        "name": "Tully",
+        "coords": [339.25, 1142],
+        "category": "NPC",
+        "description": "Inkwell Isle 3 NPC",
+        "icon": "tully.png"
+    },
+    {
+        "id": "npc17",
+        "name": "Wolfgang",
+        "coords": [454.5, 925.5],
+        "category": "NPC",
+        "description": "Inkwell Isle 3 NPC",
+        "icon": "wolf.png"
+    },
+    {
+        "id": "npc18",
+        "name": "Ludwig",
+        "coords": [359, 861.75],
+        "category": "NPC",
+        "description": "Inkwell Isle 3 NPC",
+        "icon": "ludwig.png"
+    },
+    {
+        "id": "npc19",
+        "name": "Silverworth",
+        "coords": [341.75, 928],
+        "category": "NPC",
+        "description": "Inkwell Isle 3 NPC",
+        "icon": "silver.png"
+    },
+    {
+        "id": "npc20",
+        "name": "Quadratus",
+        "coords": [222.25, 742],
+        "category": "NPC",
+        "description": "Inkwell Isle 2 NPC. Talking to this NPC will tell the player their death count.",
+        "icon": "quad.png"
+    },
+    {
+        "id": "item1",
+        "name": "Charge",
+        "coords": [555, 721],
+        "category": "Items",
+        "description": "Standard Weapon",
+        "icon": "charge.png"
+    },
+    {
+        "id": "item2",
+        "name": "Lobber",
+        "coords": [555, 711],
+        "category": "Items",
+        "description": "Standard Weapon",
+        "icon": "lobber.png"
+    },
+    {
+        "id": "item3",
+        "name": "Chaser",
+        "coords": [555, 701],
+        "category": "Items",
+        "description": "Standard Weapon",
+        "icon": "chaser.png"
+    },
+    {
+        "id": "item4",
+        "name": "Spread",
+        "coords": [555, 691],
+        "category": "Items",
+        "description": "Standard Weapon",
+        "icon": "spread.png"
+    },
+    {
+        "id": "item5",
+        "name": "Peashooter",
+        "coords": [555, 681],
+        "category": "Items",
+        "description": "Standard Weapon",
+        "icon": "pea.png"
+    },
+    {
+        "id": "item6",
+        "name": "Roundabout",
+        "coords": [555, 731],
+        "category": "Items",
+        "description": "Standard Weapon",
+        "icon": "round.png"
+    },
+    {
+        "id": "item7",
+        "name": "Crackshot",
+        "coords": [555, 741],
+        "category": "Items",
+        "description": "Standard Weapon",
+        "icon": "crack.png"
+    },
+    {
+        "id": "item8",
+        "name": "Converge",
+        "coords": [555, 751],
+        "category": "Items",
+        "description": "Standard Weapon",
+        "icon": "converge.png"
+    },
+    {
+        "id": "item9",
+        "name": "Twist-Up",
+        "coords": [555, 761],
+        "category": "Items",
+        "description": "Standard Weapon",
+        "icon": "twist.png"
+    },
+    {
+        "id": "item10",
+        "name": "Astral Cookie",
+        "coords": [602.75, 179],
+        "category": "Items",
+        "description": "Charm. Allows the player to play as Ms. Chalice.",
+        "icon": "cookie.png"
+    },
+    {
+        "id": "item11",
+        "name": "Heart",
+        "coords": [570, 686],
+        "category": "Items",
+        "description": "Charm. Grants one additional hit point while also weakening attack power by 10%.",
+        "icon": "heart.png"
+    },
+    {
+        "id": "item12",
+        "name": "Smoke Bomb",
+        "coords": [570, 696],
+        "category": "Items",
+        "description": "Charm. Grants invincibility while dashing.",
+        "icon": "smoke.png"
+    },
+    {
+        "id": "item13",
+        "name": "P. Sugar",
+        "coords": [570, 706],
+        "category": "Items",
+        "description": "Charm. Allows the player to automatically parry while in the air once.",
+        "icon": "sugar.png"
+    },
+    {
+        "id": "item14",
+        "name": "Coffee",
+        "coords": [570, 716],
+        "category": "Items",
+        "description": "Charm. Continuously fills the super meter.",
+        "icon": "coffee.png"
+    },
+    {
+        "id": "item15",
+        "name": "Twin Heart",
+        "coords": [570, 726],
+        "category": "Items",
+        "description": "Charm. Grants two additional hit points while also weakening attack power by 20%.",
+        "icon": "twin.png"
+    },
+    {
+        "id": "item16",
+        "name": "Whetstone",
+        "coords": [570, 736],
+        "category": "Items",
+        "description": "Charm. Your first parry move doubles as a damaging axe attack.",
+        "icon": "whet.png"
+    },
+    {
+        "id": "item17",
+        "name": "Heart Ring",
+        "coords": [570, 746],
+        "category": "Items",
+        "description": "Charm. After parrying for the 1st, 3rd, and 6th time, will grant an additional hit point.",
+        "icon": "ring.png"
+    },
+    {
+        "id": "item18",
+        "name": "Broken Relic",
+        "coords": [570, 756],
+        "category": "Items",
+        "description": "Charm. Does nothing while equipped.",
+        "icon": "relic.png"
+    },
+    {
+        "id": "item19",
+        "name": "Cursed Relic",
+        "coords": [545, 344],
+        "category": "Items",
+        "description": "Charm. Applied a curse to the player, randomizing weapons and reducing HP. Unlocks after defeating the Angel and Devil boss (You don't need the Broken Relic equipped).",
+        "icon": "cursed.png"
+    },
+    {
+        "id": "item20",
+        "name": "Divine Relic",
+        "coords": [548, 376],
+        "category": "Items",
+        "description": "Charm. Randomizes weapons. Applies Smoke Bomb, Whetstone, and Heart Ring status effects. Charges super meter by 5.2% every second. After defeating enough bosses with the Cursed Relic, it will upgrade into the Divine Relic.",
+        "icon": "divine.png"
+    },
+    {
+        "id": "secret1",
+        "name": "Secret Path",
+        "coords": [290, 323],
+        "category": "Secrets",
+        "description": "Secret path through the underpass.",
+        "icon": "secret.png"
+    },
+    {
+        "id": "secret2",
+        "name": "Four Mel Arrangement Member",
+        "coords": [329, 472],
+        "category": "Secrets",
+        "description": "The 4th member of the Four Mel Arrangement is hidden behind this tent.",
+        "icon": "secret.png"
+    },
+    {
+        "id": "secret3",
+        "name": "Secret Song",
+        "coords": [251.75, 621.5],
+        "category": "Secrets",
+        "description": "After the 4th member of the Four Mel Arrangement has been reunited, they will sing a secret song.",
+        "icon": "secret.png"
+    },
+    {
+        "id": "secret4",
+        "name": "Secret Path",
+        "coords": [367, 494],
+        "category": "Secrets",
+        "description": "Secret path behind the mountain.",
+        "icon": "secret.png"
+    },
+    {
+        "id": "secret5",
+        "name": "Secret Path",
+        "coords": [428, 812],
+        "category": "Secrets",
+        "description": "Secret path behind the junkyard.",
+        "icon": "secret.png"
+    },
+    {
+        "id": "secret6",
+        "name": "Minimalist Sound Mode",
+        "coords": [454.5, 935.5],
+        "category": "Secrets",
+        "description": "After speaking to Ludwig and Wolfgang multiple times, you will enable the minimalist sound mode. To change back to normal, talk to Wolfgang again.",
+        "icon": "secret.png"
+    },
+    {
+        "id": "secret7",
+        "name": "2-Strip Mode",
+        "coords": [341.75, 938],
+        "category": "Secrets",
+        "description": "After achieving at least A rank on 15 levels, talking to Silverworth will unlock the 2-Strip screen filter.",
+        "icon": "secret.png"
+    },
+    {
+        "id": "secret8",
+        "name": "Black/White Mode",
+        "coords": [339.25, 1132],
+        "category": "Secrets",
+        "description": "After achieving P rank on all Run 'n Gun levels, talking to Tully will unlock the black and white screen filter.",
+        "icon": "secret.png"
+    },
+    {
+        "id": "secret9",
+        "name": "Secret Path",
+        "coords": [621, 258],
+        "category": "Secrets",
+        "description": "Secret path behind Porkrind's Emporium.",
+        "icon": "secret.png"
+    },
+    {
+        "id": "secret10",
+        "name": "Chalice Mode",
+        "coords": [479, 276],
+        "category": "Secrets",
+        "description": "After defeating every boss in the game as Ms. Chalice, speak with Senita to unlock Chalice Mode.",
+        "icon": "secret.png"
+    },
+    {
+        "id": "secret11",
+        "name": "Vintage Mode",
+        "coords": [341.75, 948],
+        "category": "Secrets",
+        "description": "After unlocking any other filter, Vintage Mode will unlock as well.",
+        "icon": "secret.png"
+    },
+    {
+        "id": "secret12",
+        "name": "Expert Mode",
+        "coords": [607, 1348],
+        "category": "Secrets",
+        "description": "After beating every boss in regular mode, expert mode will unlock for every boss.",
+        "icon": "secret.png"
+    },
+    {
+        "id": "secret13",
+        "name": "Graveyard Hint",
+        "coords": [625.5, 297],
+        "category": "Secrets",
+        "description": "Talking to Lumin, Digby, and Prynne will give directional hints on how to solve the graveyard puzzle which is different on every playthrough.",
+        "icon": "secret.png"
+    },
+    {
+        "id": "secret14",
+        "name": "Graveyard Puzzle",
+        "coords": [545, 334],
+        "category": "Secrets",
+        "description": "This puzzle only unlocks after buying the broken relic. Touch 3 gravestones in order using the directional hints from the climbing contestants in the order they placed. This will reveal the Angel and Devil secret boss.",
+        "icon": "secret.png"
+    }
+  ]
